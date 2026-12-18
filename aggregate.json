@@ -1,0 +1,1381 @@
+{
+  "fixture": "0.1.3",
+  "fixture_sha256": {
+    "fixture.css": "88f802c45c0c4150eeeee85d71fdc15b94d7d45bd81896ab430a0fdb7b9de0ee",
+    "fixture.js": "777f7afe7ba575483640c583787a241bec312761b445f042391bbb15b072a6a7",
+    "fixture.mjs": "11b48269c1bf2389c69a11b651e08a7ef310eac72a834e323c09b628224224d6",
+    "server.mjs": "273666bb23bc9fdb38734140015cd9be71122b43b595cbb66609d602045f6312",
+    "package-lock.json": "ac8ef31278f4aef09a6307f408c1163475fe15a0d6edfef87fbd9098707d77d2",
+    "comparison/replay.mjs": "2840ab47d31ee7db316fbc0996feb9e93c4fbc3dd9639eb60ed0d932a360ddd6",
+    "comparison/package-lock.json": "deab919a0ce8f54c7274731951ec5e92b5a0f2d2c9e2798a38bc625f3a8fb2c0"
+  },
+  "fetched_packages": {
+    "axe-core": {
+      "package": "axe-core",
+      "version": "4.11.0",
+      "integrity": "sha512-ilYanEU8vxxBexpJd8cWM4ElSQq4QctCLKih0TSfjIfCQTeyH/6zVrmIJfLPrKTKJRbiG+cfnZbQIjAlJmF1jQ==",
+      "source": "https://registry.npmjs.org/axe-core/-/axe-core-4.11.0.tgz"
+    },
+    "playwright": {
+      "package": "playwright",
+      "version": "1.63.0",
+      "integrity": "sha512-+7ziBLidS4NaNCdt57SUDT+wYmmd5fmiQejUic/kb+YsYSCPyOOE9sebzMjNmQrsnNpDJqd4WHvV/8lfKfUDUg==",
+      "source": "https://registry.npmjs.org/playwright/-/playwright-1.63.0.tgz"
+    },
+    "playwright-core": {
+      "package": "playwright-core",
+      "version": "1.63.0",
+      "integrity": "sha512-rYCsBF/M5HjUch52bbtVONEFjv6Xu8sm8h72dNlR5bzIE1fvC/bxgspzkjSfU+MweEMmPM8KJebG6nnyxo5mCg==",
+      "source": "https://registry.npmjs.org/playwright-core/-/playwright-core-1.63.0.tgz"
+    },
+    "axe414": {
+      "package": "axe-core",
+      "version": "4.14.1",
+      "integrity": "sha512-FHfa+lmNjQZfJz1q8wKqIDwC6DExcHt/pkjNQb09a3NPjCKg2rhu5qb2S4r76ASyFNNtuFooJpZe37OgudVGtQ==",
+      "source": "https://registry.npmjs.org/axe-core/-/axe-core-4.14.1.tgz"
+    },
+    "accessibility-checker-engine": {
+      "package": "accessibility-checker-engine",
+      "version": "4.0.35",
+      "integrity": "sha512-0UlhdqYGsijrlFpXgUZw+g771Bp9nZcgHsvfcK2/dxPkqU2p3sOc+tQpxm/PxcDrMSRsMsP2CBovM7Jv8Z6mCA==",
+      "source": "https://registry.npmjs.org/accessibility-checker-engine/-/accessibility-checker-engine-4.0.35.tgz"
+    }
+  },
+  "test_scope": "Synthetic checkout fixture. IBM and axe scanner observations; no physical devices or assistive technology.",
+  "run_summaries": {
+    "chrome": {
+      "file": "results.json",
+      "environment": {
+        "lab": "0.1.3",
+        "browserName": "chrome",
+        "browserVersion": "158.0.8127.107",
+        "platform": "darwin",
+        "architecture": "arm64",
+        "node": "v20.10.0",
+        "playwright": "1.63.0",
+        "packages": {
+          "axe411": {
+            "package": "axe-core",
+            "version": "4.11.0",
+            "scriptSha256": "e9e5863c33a874f09bc01acd9234b7e3c871479f5eef8802fa582544465e6d01"
+          },
+          "axe414": {
+            "package": "axe-core",
+            "version": "4.14.1",
+            "scriptSha256": "29348999450cdf2849a8e70b7912fc2da85a849da39c0d0d5394f51d4a9ed95c"
+          },
+          "ibm4035": {
+            "package": "accessibility-checker-engine",
+            "version": "4.0.35",
+            "scriptSha256": "1fdeffc9579a41d2e919222e52a4f5057e54b60f8ea002a6a8004737ffd7a249"
+          }
+        },
+        "axeTags": [
+          "wcag2a",
+          "wcag2aa",
+          "wcag21a",
+          "wcag21aa",
+          "wcag22aa"
+        ],
+        "ibmPolicy": [
+          "WCAG_2_2"
+        ],
+        "observedAt": "2026-12-02T13:35:41.087Z"
+      },
+      "received": 270,
+      "allowed_get_requests": 882,
+      "blocked_requests": 0
+    },
+    "firefox-boundary": {
+      "file": "results-firefox.json",
+      "environment": {
+        "lab": "0.1.3",
+        "browserName": "firefox",
+        "browserVersion": "155.0",
+        "platform": "darwin",
+        "architecture": "arm64",
+        "node": "v20.10.0",
+        "playwright": "1.63.0",
+        "packages": {
+          "axe411": {
+            "package": "axe-core",
+            "version": "4.11.0",
+            "scriptSha256": "e9e5863c33a874f09bc01acd9234b7e3c871479f5eef8802fa582544465e6d01"
+          },
+          "axe414": {
+            "package": "axe-core",
+            "version": "4.14.1",
+            "scriptSha256": "29348999450cdf2849a8e70b7912fc2da85a849da39c0d0d5394f51d4a9ed95c"
+          },
+          "ibm4035": {
+            "package": "accessibility-checker-engine",
+            "version": "4.0.35",
+            "scriptSha256": "1fdeffc9579a41d2e919222e52a4f5057e54b60f8ea002a6a8004737ffd7a249"
+          }
+        },
+        "axeTags": [
+          "wcag2a",
+          "wcag2aa",
+          "wcag21a",
+          "wcag21aa",
+          "wcag22aa"
+        ],
+        "ibmPolicy": [
+          "WCAG_2_2"
+        ],
+        "observedAt": "2026-12-02T13:35:42.346Z"
+      },
+      "received": 27,
+      "allowed_get_requests": 81,
+      "blocked_requests": 0
+    },
+    "webkit-boundary": {
+      "file": "results-webkit.json",
+      "environment": {
+        "lab": "0.1.3",
+        "browserName": "webkit",
+        "browserVersion": "26.6",
+        "platform": "darwin",
+        "architecture": "arm64",
+        "node": "v20.10.0",
+        "playwright": "1.63.0",
+        "packages": {
+          "axe411": {
+            "package": "axe-core",
+            "version": "4.11.0",
+            "scriptSha256": "e9e5863c33a874f09bc01acd9234b7e3c871479f5eef8802fa582544465e6d01"
+          },
+          "axe414": {
+            "package": "axe-core",
+            "version": "4.14.1",
+            "scriptSha256": "29348999450cdf2849a8e70b7912fc2da85a849da39c0d0d5394f51d4a9ed95c"
+          },
+          "ibm4035": {
+            "package": "accessibility-checker-engine",
+            "version": "4.0.35",
+            "scriptSha256": "1fdeffc9579a41d2e919222e52a4f5057e54b60f8ea002a6a8004737ffd7a249"
+          }
+        },
+        "axeTags": [
+          "wcag2a",
+          "wcag2aa",
+          "wcag21a",
+          "wcag21aa",
+          "wcag22aa"
+        ],
+        "ibmPolicy": [
+          "WCAG_2_2"
+        ],
+        "observedAt": "2026-12-02T13:35:42.633Z"
+      },
+      "received": 27,
+      "allowed_get_requests": 81,
+      "blocked_requests": 0
+    }
+  },
+  "spacing": [
+    {
+      "browser": "chrome",
+      "lang": "en",
+      "width": 390,
+      "center_distance_css_px": 16,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "FAIL"
+      }
+    },
+    {
+      "browser": "chrome",
+      "lang": "en",
+      "width": 390,
+      "center_distance_css_px": 18,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "FAIL"
+      }
+    },
+    {
+      "browser": "chrome",
+      "lang": "en",
+      "width": 390,
+      "center_distance_css_px": 19,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "FAIL"
+      }
+    },
+    {
+      "browser": "chrome",
+      "lang": "en",
+      "width": 390,
+      "center_distance_css_px": 20,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "PASS"
+      }
+    },
+    {
+      "browser": "chrome",
+      "lang": "en",
+      "width": 390,
+      "center_distance_css_px": 21,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "PASS"
+      }
+    },
+    {
+      "browser": "chrome",
+      "lang": "en",
+      "width": 390,
+      "center_distance_css_px": 22,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "PASS"
+      }
+    },
+    {
+      "browser": "chrome",
+      "lang": "en",
+      "width": 390,
+      "center_distance_css_px": 23,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "PASS"
+      }
+    },
+    {
+      "browser": "chrome",
+      "lang": "en",
+      "width": 390,
+      "center_distance_css_px": 24,
+      "two_16px_targets": {
+        "axe411": "PASS",
+        "axe414": "PASS",
+        "ibm4035": "PASS"
+      }
+    },
+    {
+      "browser": "chrome",
+      "lang": "en",
+      "width": 390,
+      "center_distance_css_px": 28,
+      "two_16px_targets": {
+        "axe411": "PASS",
+        "axe414": "PASS",
+        "ibm4035": "PASS"
+      }
+    },
+    {
+      "browser": "chrome",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 16,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "FAIL"
+      }
+    },
+    {
+      "browser": "chrome",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 18,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "FAIL"
+      }
+    },
+    {
+      "browser": "chrome",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 19,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "FAIL"
+      }
+    },
+    {
+      "browser": "chrome",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 20,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "PASS"
+      }
+    },
+    {
+      "browser": "chrome",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 21,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "PASS"
+      }
+    },
+    {
+      "browser": "chrome",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 22,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "PASS"
+      }
+    },
+    {
+      "browser": "chrome",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 23,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "PASS"
+      }
+    },
+    {
+      "browser": "chrome",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 24,
+      "two_16px_targets": {
+        "axe411": "PASS",
+        "axe414": "PASS",
+        "ibm4035": "PASS"
+      }
+    },
+    {
+      "browser": "chrome",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 28,
+      "two_16px_targets": {
+        "axe411": "PASS",
+        "axe414": "PASS",
+        "ibm4035": "PASS"
+      }
+    },
+    {
+      "browser": "firefox-boundary",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 16,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "FAIL"
+      }
+    },
+    {
+      "browser": "firefox-boundary",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 18,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "FAIL"
+      }
+    },
+    {
+      "browser": "firefox-boundary",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 19,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "FAIL"
+      }
+    },
+    {
+      "browser": "firefox-boundary",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 20,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "PASS"
+      }
+    },
+    {
+      "browser": "firefox-boundary",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 21,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "PASS"
+      }
+    },
+    {
+      "browser": "firefox-boundary",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 22,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "PASS"
+      }
+    },
+    {
+      "browser": "firefox-boundary",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 23,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "PASS"
+      }
+    },
+    {
+      "browser": "firefox-boundary",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 24,
+      "two_16px_targets": {
+        "axe411": "PASS",
+        "axe414": "PASS",
+        "ibm4035": "PASS"
+      }
+    },
+    {
+      "browser": "firefox-boundary",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 28,
+      "two_16px_targets": {
+        "axe411": "PASS",
+        "axe414": "PASS",
+        "ibm4035": "PASS"
+      }
+    },
+    {
+      "browser": "webkit-boundary",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 16,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "FAIL"
+      }
+    },
+    {
+      "browser": "webkit-boundary",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 18,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "FAIL"
+      }
+    },
+    {
+      "browser": "webkit-boundary",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 19,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "FAIL"
+      }
+    },
+    {
+      "browser": "webkit-boundary",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 20,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "PASS"
+      }
+    },
+    {
+      "browser": "webkit-boundary",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 21,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "PASS"
+      }
+    },
+    {
+      "browser": "webkit-boundary",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 22,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "PASS"
+      }
+    },
+    {
+      "browser": "webkit-boundary",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 23,
+      "two_16px_targets": {
+        "axe411": "FAIL",
+        "axe414": "FAIL",
+        "ibm4035": "PASS"
+      }
+    },
+    {
+      "browser": "webkit-boundary",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 24,
+      "two_16px_targets": {
+        "axe411": "PASS",
+        "axe414": "PASS",
+        "ibm4035": "PASS"
+      }
+    },
+    {
+      "browser": "webkit-boundary",
+      "lang": "fr",
+      "width": 390,
+      "center_distance_css_px": 28,
+      "two_16px_targets": {
+        "axe411": "PASS",
+        "axe414": "PASS",
+        "ibm4035": "PASS"
+      }
+    }
+  ],
+  "focus": [
+    {
+      "browser": "chrome",
+      "lang": "en",
+      "width": 1440,
+      "variant": "bad",
+      "state": "initial",
+      "active": "",
+      "geometry": {
+        "pay": {
+          "x": 304,
+          "y": 1356.9375,
+          "width": 151.3125,
+          "height": 48.796875,
+          "top": 1356.9375,
+          "right": 455.3125,
+          "bottom": 1405.734375,
+          "left": 304
+        },
+        "preceding": {
+          "x": 304,
+          "y": 1258.140625,
+          "width": 165.640625,
+          "height": 48.796875,
+          "top": 1258.140625,
+          "right": 469.640625,
+          "bottom": 1306.9375,
+          "left": 304
+        },
+        "bar": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 140,
+          "top": 0,
+          "right": 1440,
+          "bottom": 140,
+          "left": 0
+        },
+        "fullyObscured": false,
+        "fullyVisible": false
+      },
+      "ibmPotentials": [],
+      "raw": "raw-chrome/en-1440-focus-bad-initial-ibm4035.json"
+    },
+    {
+      "browser": "chrome",
+      "lang": "en",
+      "width": 1440,
+      "variant": "bad",
+      "state": "interacted",
+      "active": "pay",
+      "geometry": {
+        "pay": {
+          "x": 304,
+          "y": -0.0625,
+          "width": 151.3125,
+          "height": 48.796875,
+          "top": -0.0625,
+          "right": 455.3125,
+          "bottom": 48.734375,
+          "left": 304
+        },
+        "preceding": {
+          "x": 304,
+          "y": -98.859375,
+          "width": 165.640625,
+          "height": 48.796875,
+          "top": -98.859375,
+          "right": 469.640625,
+          "bottom": -50.0625,
+          "left": 304
+        },
+        "bar": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 140,
+          "top": 0,
+          "right": 1440,
+          "bottom": 140,
+          "left": 0
+        },
+        "fullyObscured": true,
+        "fullyVisible": false,
+        "coverAtVisibleCenter": "bar"
+      },
+      "ibmPotentials": [
+        {
+          "rule": "element_tabbable_unobscured",
+          "value": [
+            "VIOLATION",
+            "POTENTIAL"
+          ],
+          "reason": "potential_obscured",
+          "path": "/html[1]/body[1]/main[1]/button[2]",
+          "snippet": null
+        }
+      ],
+      "raw": "raw-chrome/en-1440-focus-bad-interacted-ibm4035.json"
+    },
+    {
+      "browser": "chrome",
+      "lang": "en",
+      "width": 1440,
+      "variant": "fixed",
+      "state": "initial",
+      "active": "",
+      "geometry": {
+        "pay": {
+          "x": 304,
+          "y": 1356.9375,
+          "width": 151.3125,
+          "height": 48.796875,
+          "top": 1356.9375,
+          "right": 455.3125,
+          "bottom": 1405.734375,
+          "left": 304
+        },
+        "preceding": {
+          "x": 304,
+          "y": 1258.140625,
+          "width": 165.640625,
+          "height": 48.796875,
+          "top": 1258.140625,
+          "right": 469.640625,
+          "bottom": 1306.9375,
+          "left": 304
+        },
+        "bar": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 140,
+          "top": 0,
+          "right": 1440,
+          "bottom": 140,
+          "left": 0
+        },
+        "fullyObscured": false,
+        "fullyVisible": false
+      },
+      "ibmPotentials": [],
+      "raw": "raw-chrome/en-1440-focus-fixed-initial-ibm4035.json"
+    },
+    {
+      "browser": "chrome",
+      "lang": "en",
+      "width": 1440,
+      "variant": "fixed",
+      "state": "interacted",
+      "active": "pay",
+      "geometry": {
+        "pay": {
+          "x": 304,
+          "y": 159.9375,
+          "width": 151.3125,
+          "height": 48.796875,
+          "top": 159.9375,
+          "right": 455.3125,
+          "bottom": 208.734375,
+          "left": 304
+        },
+        "preceding": {
+          "x": 304,
+          "y": 61.140625,
+          "width": 165.640625,
+          "height": 48.796875,
+          "top": 61.140625,
+          "right": 469.640625,
+          "bottom": 109.9375,
+          "left": 304
+        },
+        "bar": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 140,
+          "top": 0,
+          "right": 1440,
+          "bottom": 140,
+          "left": 0
+        },
+        "fullyObscured": false,
+        "fullyVisible": true,
+        "coverAtVisibleCenter": "pay"
+      },
+      "ibmPotentials": [
+        {
+          "rule": "element_tabbable_unobscured",
+          "value": [
+            "VIOLATION",
+            "POTENTIAL"
+          ],
+          "reason": "potential_obscured",
+          "path": "/html[1]/body[1]/main[1]/button[1]",
+          "snippet": null
+        }
+      ],
+      "raw": "raw-chrome/en-1440-focus-fixed-interacted-ibm4035.json"
+    },
+    {
+      "browser": "chrome",
+      "lang": "en",
+      "width": 390,
+      "variant": "bad",
+      "state": "initial",
+      "active": "",
+      "geometry": {
+        "pay": {
+          "x": 24,
+          "y": 1350.875,
+          "width": 151.3125,
+          "height": 48.796875,
+          "top": 1350.875,
+          "right": 175.3125,
+          "bottom": 1399.671875,
+          "left": 24
+        },
+        "preceding": {
+          "x": 24,
+          "y": 1252.078125,
+          "width": 165.640625,
+          "height": 48.796875,
+          "top": 1252.078125,
+          "right": 189.640625,
+          "bottom": 1300.875,
+          "left": 24
+        },
+        "bar": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 140,
+          "top": 0,
+          "right": 390,
+          "bottom": 140,
+          "left": 0
+        },
+        "fullyObscured": false,
+        "fullyVisible": false
+      },
+      "ibmPotentials": [],
+      "raw": "raw-chrome/en-390-focus-bad-initial-ibm4035.json"
+    },
+    {
+      "browser": "chrome",
+      "lang": "en",
+      "width": 390,
+      "variant": "bad",
+      "state": "interacted",
+      "active": "pay",
+      "geometry": {
+        "pay": {
+          "x": 24,
+          "y": -0.125,
+          "width": 151.3125,
+          "height": 48.796875,
+          "top": -0.125,
+          "right": 175.3125,
+          "bottom": 48.671875,
+          "left": 24
+        },
+        "preceding": {
+          "x": 24,
+          "y": -98.921875,
+          "width": 165.640625,
+          "height": 48.796875,
+          "top": -98.921875,
+          "right": 189.640625,
+          "bottom": -50.125,
+          "left": 24
+        },
+        "bar": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 140,
+          "top": 0,
+          "right": 390,
+          "bottom": 140,
+          "left": 0
+        },
+        "fullyObscured": true,
+        "fullyVisible": false,
+        "coverAtVisibleCenter": "bar"
+      },
+      "ibmPotentials": [
+        {
+          "rule": "element_tabbable_unobscured",
+          "value": [
+            "VIOLATION",
+            "POTENTIAL"
+          ],
+          "reason": "potential_obscured",
+          "path": "/html[1]/body[1]/main[1]/button[2]",
+          "snippet": null
+        }
+      ],
+      "raw": "raw-chrome/en-390-focus-bad-interacted-ibm4035.json"
+    },
+    {
+      "browser": "chrome",
+      "lang": "en",
+      "width": 390,
+      "variant": "fixed",
+      "state": "initial",
+      "active": "",
+      "geometry": {
+        "pay": {
+          "x": 24,
+          "y": 1350.875,
+          "width": 151.3125,
+          "height": 48.796875,
+          "top": 1350.875,
+          "right": 175.3125,
+          "bottom": 1399.671875,
+          "left": 24
+        },
+        "preceding": {
+          "x": 24,
+          "y": 1252.078125,
+          "width": 165.640625,
+          "height": 48.796875,
+          "top": 1252.078125,
+          "right": 189.640625,
+          "bottom": 1300.875,
+          "left": 24
+        },
+        "bar": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 140,
+          "top": 0,
+          "right": 390,
+          "bottom": 140,
+          "left": 0
+        },
+        "fullyObscured": false,
+        "fullyVisible": false
+      },
+      "ibmPotentials": [],
+      "raw": "raw-chrome/en-390-focus-fixed-initial-ibm4035.json"
+    },
+    {
+      "browser": "chrome",
+      "lang": "en",
+      "width": 390,
+      "variant": "fixed",
+      "state": "interacted",
+      "active": "pay",
+      "geometry": {
+        "pay": {
+          "x": 24,
+          "y": 159.875,
+          "width": 151.3125,
+          "height": 48.796875,
+          "top": 159.875,
+          "right": 175.3125,
+          "bottom": 208.671875,
+          "left": 24
+        },
+        "preceding": {
+          "x": 24,
+          "y": 61.078125,
+          "width": 165.640625,
+          "height": 48.796875,
+          "top": 61.078125,
+          "right": 189.640625,
+          "bottom": 109.875,
+          "left": 24
+        },
+        "bar": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 140,
+          "top": 0,
+          "right": 390,
+          "bottom": 140,
+          "left": 0
+        },
+        "fullyObscured": false,
+        "fullyVisible": true,
+        "coverAtVisibleCenter": "pay"
+      },
+      "ibmPotentials": [
+        {
+          "rule": "element_tabbable_unobscured",
+          "value": [
+            "VIOLATION",
+            "POTENTIAL"
+          ],
+          "reason": "potential_obscured",
+          "path": "/html[1]/body[1]/main[1]/button[1]",
+          "snippet": null
+        }
+      ],
+      "raw": "raw-chrome/en-390-focus-fixed-interacted-ibm4035.json"
+    },
+    {
+      "browser": "chrome",
+      "lang": "fr",
+      "width": 1440,
+      "variant": "bad",
+      "state": "initial",
+      "active": "",
+      "geometry": {
+        "pay": {
+          "x": 304,
+          "y": 1356.9375,
+          "width": 166.09375,
+          "height": 48.796875,
+          "top": 1356.9375,
+          "right": 470.09375,
+          "bottom": 1405.734375,
+          "left": 304
+        },
+        "preceding": {
+          "x": 304,
+          "y": 1258.140625,
+          "width": 225.109375,
+          "height": 48.796875,
+          "top": 1258.140625,
+          "right": 529.109375,
+          "bottom": 1306.9375,
+          "left": 304
+        },
+        "bar": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 140,
+          "top": 0,
+          "right": 1440,
+          "bottom": 140,
+          "left": 0
+        },
+        "fullyObscured": false,
+        "fullyVisible": false
+      },
+      "ibmPotentials": [],
+      "raw": "raw-chrome/fr-1440-focus-bad-initial-ibm4035.json"
+    },
+    {
+      "browser": "chrome",
+      "lang": "fr",
+      "width": 1440,
+      "variant": "bad",
+      "state": "interacted",
+      "active": "pay",
+      "geometry": {
+        "pay": {
+          "x": 304,
+          "y": -0.0625,
+          "width": 166.09375,
+          "height": 48.796875,
+          "top": -0.0625,
+          "right": 470.09375,
+          "bottom": 48.734375,
+          "left": 304
+        },
+        "preceding": {
+          "x": 304,
+          "y": -98.859375,
+          "width": 225.109375,
+          "height": 48.796875,
+          "top": -98.859375,
+          "right": 529.109375,
+          "bottom": -50.0625,
+          "left": 304
+        },
+        "bar": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 140,
+          "top": 0,
+          "right": 1440,
+          "bottom": 140,
+          "left": 0
+        },
+        "fullyObscured": true,
+        "fullyVisible": false,
+        "coverAtVisibleCenter": "bar"
+      },
+      "ibmPotentials": [
+        {
+          "rule": "element_tabbable_unobscured",
+          "value": [
+            "VIOLATION",
+            "POTENTIAL"
+          ],
+          "reason": "potential_obscured",
+          "path": "/html[1]/body[1]/main[1]/button[2]",
+          "snippet": null
+        }
+      ],
+      "raw": "raw-chrome/fr-1440-focus-bad-interacted-ibm4035.json"
+    },
+    {
+      "browser": "chrome",
+      "lang": "fr",
+      "width": 1440,
+      "variant": "fixed",
+      "state": "initial",
+      "active": "",
+      "geometry": {
+        "pay": {
+          "x": 304,
+          "y": 1356.9375,
+          "width": 166.09375,
+          "height": 48.796875,
+          "top": 1356.9375,
+          "right": 470.09375,
+          "bottom": 1405.734375,
+          "left": 304
+        },
+        "preceding": {
+          "x": 304,
+          "y": 1258.140625,
+          "width": 225.109375,
+          "height": 48.796875,
+          "top": 1258.140625,
+          "right": 529.109375,
+          "bottom": 1306.9375,
+          "left": 304
+        },
+        "bar": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 140,
+          "top": 0,
+          "right": 1440,
+          "bottom": 140,
+          "left": 0
+        },
+        "fullyObscured": false,
+        "fullyVisible": false
+      },
+      "ibmPotentials": [],
+      "raw": "raw-chrome/fr-1440-focus-fixed-initial-ibm4035.json"
+    },
+    {
+      "browser": "chrome",
+      "lang": "fr",
+      "width": 1440,
+      "variant": "fixed",
+      "state": "interacted",
+      "active": "pay",
+      "geometry": {
+        "pay": {
+          "x": 304,
+          "y": 159.9375,
+          "width": 166.09375,
+          "height": 48.796875,
+          "top": 159.9375,
+          "right": 470.09375,
+          "bottom": 208.734375,
+          "left": 304
+        },
+        "preceding": {
+          "x": 304,
+          "y": 61.140625,
+          "width": 225.109375,
+          "height": 48.796875,
+          "top": 61.140625,
+          "right": 529.109375,
+          "bottom": 109.9375,
+          "left": 304
+        },
+        "bar": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 140,
+          "top": 0,
+          "right": 1440,
+          "bottom": 140,
+          "left": 0
+        },
+        "fullyObscured": false,
+        "fullyVisible": true,
+        "coverAtVisibleCenter": "pay"
+      },
+      "ibmPotentials": [
+        {
+          "rule": "element_tabbable_unobscured",
+          "value": [
+            "VIOLATION",
+            "POTENTIAL"
+          ],
+          "reason": "potential_obscured",
+          "path": "/html[1]/body[1]/main[1]/button[1]",
+          "snippet": null
+        }
+      ],
+      "raw": "raw-chrome/fr-1440-focus-fixed-interacted-ibm4035.json"
+    },
+    {
+      "browser": "chrome",
+      "lang": "fr",
+      "width": 390,
+      "variant": "bad",
+      "state": "initial",
+      "active": "",
+      "geometry": {
+        "pay": {
+          "x": 24,
+          "y": 1350.875,
+          "width": 166.09375,
+          "height": 48.796875,
+          "top": 1350.875,
+          "right": 190.09375,
+          "bottom": 1399.671875,
+          "left": 24
+        },
+        "preceding": {
+          "x": 24,
+          "y": 1252.078125,
+          "width": 225.109375,
+          "height": 48.796875,
+          "top": 1252.078125,
+          "right": 249.109375,
+          "bottom": 1300.875,
+          "left": 24
+        },
+        "bar": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 140,
+          "top": 0,
+          "right": 390,
+          "bottom": 140,
+          "left": 0
+        },
+        "fullyObscured": false,
+        "fullyVisible": false
+      },
+      "ibmPotentials": [],
+      "raw": "raw-chrome/fr-390-focus-bad-initial-ibm4035.json"
+    },
+    {
+      "browser": "chrome",
+      "lang": "fr",
+      "width": 390,
+      "variant": "bad",
+      "state": "interacted",
+      "active": "pay",
+      "geometry": {
+        "pay": {
+          "x": 24,
+          "y": -0.125,
+          "width": 166.09375,
+          "height": 48.796875,
+          "top": -0.125,
+          "right": 190.09375,
+          "bottom": 48.671875,
+          "left": 24
+        },
+        "preceding": {
+          "x": 24,
+          "y": -98.921875,
+          "width": 225.109375,
+          "height": 48.796875,
+          "top": -98.921875,
+          "right": 249.109375,
+          "bottom": -50.125,
+          "left": 24
+        },
+        "bar": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 140,
+          "top": 0,
+          "right": 390,
+          "bottom": 140,
+          "left": 0
+        },
+        "fullyObscured": true,
+        "fullyVisible": false,
+        "coverAtVisibleCenter": "bar"
+      },
+      "ibmPotentials": [
+        {
+          "rule": "element_tabbable_unobscured",
+          "value": [
+            "VIOLATION",
+            "POTENTIAL"
+          ],
+          "reason": "potential_obscured",
+          "path": "/html[1]/body[1]/main[1]/button[2]",
+          "snippet": null
+        }
+      ],
+      "raw": "raw-chrome/fr-390-focus-bad-interacted-ibm4035.json"
+    },
+    {
+      "browser": "chrome",
+      "lang": "fr",
+      "width": 390,
+      "variant": "fixed",
+      "state": "initial",
+      "active": "",
+      "geometry": {
+        "pay": {
+          "x": 24,
+          "y": 1350.875,
+          "width": 166.09375,
+          "height": 48.796875,
+          "top": 1350.875,
+          "right": 190.09375,
+          "bottom": 1399.671875,
+          "left": 24
+        },
+        "preceding": {
+          "x": 24,
+          "y": 1252.078125,
+          "width": 225.109375,
+          "height": 48.796875,
+          "top": 1252.078125,
+          "right": 249.109375,
+          "bottom": 1300.875,
+          "left": 24
+        },
+        "bar": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 140,
+          "top": 0,
+          "right": 390,
+          "bottom": 140,
+          "left": 0
+        },
+        "fullyObscured": false,
+        "fullyVisible": false
+      },
+      "ibmPotentials": [],
+      "raw": "raw-chrome/fr-390-focus-fixed-initial-ibm4035.json"
+    },
+    {
+      "browser": "chrome",
+      "lang": "fr",
+      "width": 390,
+      "variant": "fixed",
+      "state": "interacted",
+      "active": "pay",
+      "geometry": {
+        "pay": {
+          "x": 24,
+          "y": 159.875,
+          "width": 166.09375,
+          "height": 48.796875,
+          "top": 159.875,
+          "right": 190.09375,
+          "bottom": 208.671875,
+          "left": 24
+        },
+        "preceding": {
+          "x": 24,
+          "y": 61.078125,
+          "width": 225.109375,
+          "height": 48.796875,
+          "top": 61.078125,
+          "right": 249.109375,
+          "bottom": 109.875,
+          "left": 24
+        },
+        "bar": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 140,
+          "top": 0,
+          "right": 390,
+          "bottom": 140,
+          "left": 0
+        },
+        "fullyObscured": false,
+        "fullyVisible": true,
+        "coverAtVisibleCenter": "pay"
+      },
+      "ibmPotentials": [
+        {
+          "rule": "element_tabbable_unobscured",
+          "value": [
+            "VIOLATION",
+            "POTENTIAL"
+          ],
+          "reason": "potential_obscured",
+          "path": "/html[1]/body[1]/main[1]/button[1]",
+          "snippet": null
+        }
+      ],
+      "raw": "raw-chrome/fr-390-focus-fixed-interacted-ibm4035.json"
+    }
+  ],
+  "raw_reports": {
+    "count": 324,
+    "storage": "raw-*/ within comparison/",
+    "checksums": "../PACKAGE-MANIFEST.json"
+  }
+}

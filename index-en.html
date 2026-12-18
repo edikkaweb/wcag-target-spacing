@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<link rel="canonical" href="https://edikkaweb.github.io/wcag-target-spacing/index-en.html">
+<link rel="alternate" hreflang="fr" href="https://edikkaweb.github.io/wcag-target-spacing/">
+<link rel="alternate" hreflang="en" href="https://edikkaweb.github.io/wcag-target-spacing/index-en.html">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Target spacing · Sources and evidence · Edikka</title>
+<meta name="description" content="Reproduce Edikka tests on 16 px targets. Explore axe-core and IBM reports, the geometry engine and gaps from 0 to 12 px.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f3;color:#0c202a;font:1rem/1.6 system-ui,sans-serif}main{max-width:51rem;margin:auto;padding:clamp(1.2rem,4vw,3rem)}
+nav,section{border-bottom:1px solid #abb8b4;padding:1.45rem 0}nav{display:flex;justify-content:space-between;align-items:center}
+h1{font-size:clamp(2rem,6vw,3.8rem);line-height:1.08;letter-spacing:-.04em;margin:.3em 0}h2{font-size:1.42rem;line-height:1.25}
+strong,a{color:#405816}a{display:inline-block;padding:.65rem .1rem;text-underline-offset:.25em}a:hover{text-decoration-thickness:2px}a:focus-visible{outline:3px solid #005595;outline-offset:3px}
+.cta{background:#0c202a;color:white;padding:.9rem 1.4rem}code{overflow-wrap:anywhere}ul{padding-left:1.2rem}
+</style>
+<main>
+<nav aria-label="Language"><strong>EDIKKA · WCAG 2.2</strong><a lang="fr" href="index.html">Français</a></nav>
+<section>
+<strong>Sources and evidence · 2 and 18 December 2026</strong>
+<h1>Target spacing</h1>
+<p>At a 7 px gap between two aligned 16 × 16 px squares, both versions of axe-core flag a problem while IBM Equal Access flags none. The 24 px circles still overlap. At 8 px, they just touch and neither tool flags this rule.</p>
+<a class="cta" href="https://www.edikka.com/en/library/wcag-target-spacing">Test your dimensions on Edikka</a>
+</section>
+<section>
+<h2>Trace each measurement</h2>
+<p>At gaps of 4 to 7 px the centres are 20–23 px apart. The two 24 px circles overlap. In this layout IBM rule 4.0.35 measures at least 12 px to the neighbouring edge without comparing the two circles.</p>
+<p><a href="https://github.com/IBMa/equal-access/blob/9c48551b80eba9fe35d917057ad5684a91c2b990/accessibility-checker-engine/src/v4/rules/target_spacing_sufficient.ts#L205-L234">IBM rule checked on 18 December 2026</a> · <a href="https://www.w3.org/TR/WCAG22/#target-size-minimum">W3C criterion 2.5.8</a></p>
+<p>On 18 December, six series on Chrome, Firefox and WebKit in French and English reproduced the findings for all nine gaps tested.</p>
+<ul>
+<li><a href="spacing-20261218.csv">18 December · 162 results (CSV)</a></li>
+<li><a href="spacing-shapes-20261218.zip">18 December · Wide button, diagonal and vertical layouts, 108 additional reports (ZIP)</a></li>
+<li><a href="spacing-20261218.zip">18 December · Reports, protocol and bilingual script (ZIP)</a></li>
+</ul>
+<p>The CSV lists the path and checksum of each report inside the ZIP. The 108 observations cover nine gaps at 390 px in French and English on Chrome and in French on Firefox and WebKit. They concern the target size rule on synthetic pages.</p>
+<ul>
+<li><a href="spacing-20261202.csv">108 checked results (CSV)</a></li>
+<li><a href="aggregate.json">Original v0.1.3 measurements (JSON)</a></li>
+<li><a href="wcag22-guide-0.1.5.zip">Kit v0.1.5 with raw reports and replay instructions (ZIP)</a></li>
+<li><a href="SHA256SUMS">Check SHA-256 digests</a></li>
+</ul>
+</section>
+<section>
+<h2>Verify the geometry</h2>
+<p>Save these two files to the same folder and run <code>node test.mjs</code>. The calculation covers two rectangles. Check other targets and exceptions on the actual website.</p>
+<ul><li><a href="target-spacing.mjs" download>Geometry engine</a></li>
+<li><a href="test.mjs" download>12,096 configurations and boundary cases</a></li>
+<li><a href="https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html">W3C examples for criterion 2.5.8</a></li></ul>
+</section>
+<footer><a href="https://github.com/edikkaweb/wcag-target-spacing">Source on GitHub</a> · <a href="LICENCES.txt">Edikka / Bertrand Morel · MIT · CC BY 4.0</a></footer>
+</main></html>
