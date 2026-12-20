@@ -1,6 +1,6 @@
 # WCAG 2.2 · 2.5.8 · Edikka
 
-[Tester les dimensions sur Edikka](https://www.edikka.com/bibliotheque/espacement-des-cibles-wcag) · [Test dimensions on Edikka](https://www.edikka.com/en/library/wcag-target-spacing)
+[Essayer le labo sur l’espacement des cibles](https://www.edikka.com/bibliotheque/espacement-des-cibles-wcag#experiment) · [Try the target spacing lab](https://www.edikka.com/en/library/wcag-target-spacing#experiment)
 
 [Dossier de preuves FR](https://edikkaweb.github.io/wcag-target-spacing/) · [Evidence in English](https://edikkaweb.github.io/wcag-target-spacing/index-en.html)
 
